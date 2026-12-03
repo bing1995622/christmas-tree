@@ -1,2 +1,18 @@
-# christmas-tree
-christmas-tree v17.6 - 一棵会转的粒子圣诞树 / an animated particle Christmas tree
+# christmas-tree v17.6
+
+一棵会转的粒子圣诞树 —— 单文件 HTML，无需任何依赖，打开即看。
+
+## 效果
+
+- 3D 粒子构成的锥形圣诞树，缓慢自转，可鼠标拖拽旋转
+- 漫天飘雪、树上暖金灯串、地面倒影
+- 纯 Canvas 2D 手绘粒子，无框架、无外部资源、无网络请求
+- 适配移动端；支持 `prefers-reduced-motion`（系统开启「减弱动态效果」时自动降速/静止）
+
+## 使用
+
+直接用浏览器打开 `index.html`，或访问 GitHub Pages 生成的在线地址。
+
+## 许可
+
+MIT
